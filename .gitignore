@@ -1,0 +1,26 @@
+# Local database credentials / overrides
+includes/db.local.php
+*.local.php
+.env
+.env.*
+
+# Database dumps
+*.sql.gz
+*.dump
+
+# Dependencies
+vendor/
+node_modules/
+
+# Logs and temp files
+*.log
+logs/
+tmp/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
